@@ -50,3 +50,5 @@ myBtn.onclick = myFunc;
 function myFunc2() {
   console.log("nimadir");
 }
+
+gfddgf
